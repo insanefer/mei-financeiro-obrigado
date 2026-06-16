@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bem-vindo(a) ao MEI Financeiro! 🎉</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    background: #0E1720;
+    color: #F0F4F8;
+    font-family: 'Inter', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem 1.2rem;
+    text-align: center;
+  }
+
+  .logo {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 1.4rem;
+    font-weight: 800;
+    color: #00C48C;
+    margin-bottom: 2rem;
+  }
+  .logo span { color: #F0F4F8; }
+
+  .card {
+    background: #172030;
+    border: 1px solid rgba(255,255,255,.08);
+    border-radius: 24px;
+    padding: 2rem 1.5rem;
+    max-width: 480px;
+    width: 100%;
+  }
+
+  .emoji-big {
+    font-size: 3.5rem;
+    margin-bottom: 1rem;
+    display: block;
+    animation: bounce .6s ease infinite alternate;
+  }
+  @keyframes bounce {
+    from { transform: translateY(0); }
+    to { transform: translateY(-8px); }
+  }
+
+  h1 {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 800;
+    margin-bottom: .5rem;
+    line-height: 1.2;
+  }
+  h1 em { font-style: normal; color: #00C48C; }
+
+  .sub {
+    font-size: .9rem;
+    color: #8A9BB0;
+    margin-bottom: 2rem;
+    line-height: 1.6;
+  }
+
+  /* Steps */
+  .steps {
+    text-align: left;
+    margin-bottom: 1.8rem;
+  }
+  .step {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    padding: .9rem;
+    border-radius: 14px;
+    margin-bottom: .6rem;
+    background: rgba(0,196,140,.06);
+    border: 1px solid rgba(0,196,140,.15);
+    transition: transform .15s;
+  }
+  .step:hover { transform: translateX(4px); }
+  .step-num {
+    width: 32px; height: 32px;
+    border-radius: 50%;
+    background: #00C48C;
+    color: #0E1720;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: .85rem;
+    font-weight: 800;
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0;
+  }
+  .step-content { flex: 1; }
+  .step-title {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: .88rem;
+    font-weight: 700;
+    margin-bottom: .2rem;
+  }
+  .step-desc {
+    font-size: .78rem;
+    color: #8A9BB0;
+    line-height: 1.5;
+  }
+  .step-desc strong { color: #00C48C; }
+
+  /* Alerta email */
+  .alerta {
+    background: rgba(201,168,76,.08);
+    border: 1px solid rgba(201,168,76,.25);
+    border-radius: 12px;
+    padding: .9rem 1rem;
+    margin-bottom: 1.5rem;
+    display: flex;
+    align-items: flex-start;
+    gap: .6rem;
+    text-align: left;
+  }
+  .alerta-icon { font-size: 1.1rem; flex-shrink: 0; margin-top: .1rem; }
+  .alerta-text { font-size: .8rem; color: #C9A84C; line-height: 1.5; }
+  .alerta-text strong { font-weight: 700; }
+
+  /* Botão */
+  .btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: .5rem;
+    width: 100%;
+    background: #00C48C;
+    color: #0E1720;
+    border: none;
+    border-radius: 14px;
+    padding: 1rem;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 1rem;
+    font-weight: 800;
+    cursor: pointer;
+    text-decoration: none;
+    transition: transform .15s, opacity .15s;
+    margin-bottom: .7rem;
+  }
+  .btn:hover { transform: translateY(-2px); opacity: .9; }
+
+  .btn-ajuda {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: .5rem;
+    width: 100%;
+    background: transparent;
+    color: #8A9BB0;
+    border: 1px solid rgba(255,255,255,.08);
+    border-radius: 14px;
+    padding: .85rem;
+    font-size: .88rem;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    transition: border-color .2s, color .2s;
+  }
+  .btn-ajuda:hover { border-color: #00C48C; color: #00C48C; }
+
+  .footer-txt {
+    margin-top: 2rem;
+    font-size: .72rem;
+    color: #4A5568;
+    line-height: 1.6;
+  }
+</style>
+</head>
+<body>
+
+<div class="logo">MEI <span>Financeiro</span></div>
+
+<div class="card">
+  <span class="emoji-big">🎉</span>
+
+  <h1>Compra confirmada!<br><em>Bem-vindo(a) ao MEI Financeiro</em></h1>
+  <p class="sub">Sua assinatura foi aprovada. Agora é só criar sua conta no app e começar a organizar as finanças do seu MEI!</p>
+
+  <div class="alerta">
+    <div class="alerta-icon">⚠️</div>
+    <div class="alerta-text"><strong>Importante:</strong> use o mesmo e-mail desta compra para criar sua conta no app. Se usar um e-mail diferente, o acesso não será liberado automaticamente.</div>
+  </div>
+
+  <div class="steps">
+    <div class="step">
+      <div class="step-num">1</div>
+      <div class="step-content">
+        <div class="step-title">Acesse o app</div>
+        <div class="step-desc">Clique no botão abaixo ou acesse <strong>mei.jzzenitthsolutions.com</strong></div>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">2</div>
+      <div class="step-content">
+        <div class="step-title">Clique em "Criar conta"</div>
+        <div class="step-desc">Use o <strong>mesmo e-mail desta compra</strong> para se cadastrar</div>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">3</div>
+      <div class="step-content">
+        <div class="step-title">Escolha sua senha e acesse</div>
+        <div class="step-desc">Seu acesso já estará <strong>liberado automaticamente</strong> — é só entrar!</div>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">4</div>
+      <div class="step-content">
+        <div class="step-title">Configure seu perfil de MEI</div>
+        <div class="step-desc">Informe seu tipo de MEI (Serviço, Comércio, Caminhoneiro...) e comece a lançar!</div>
+      </div>
+    </div>
+  </div>
+
+  <a href="https://mei.jzzenitthsolutions.com" target="_blank" class="btn">
+    🚀 Acessar o MEI Financeiro agora
+  </a>
+
+  <a href="https://wa.me/5511915392301?text=Ol%C3%A1%2C%20acabei%20de%20assinar%20o%20MEI%20Financeiro%20e%20preciso%20de%20ajuda!" target="_blank" class="btn-ajuda">
+    💬 Precisa de ajuda? Fale no WhatsApp
+  </a>
+</div>
+
+<div class="footer-txt">
+  MEI Financeiro · JZ Zenitth Solutions<br>
+  CNPJ 34.172.968/0001-17
+</div>
+
+</body>
+</html>
